@@ -1,9 +1,9 @@
 {
-  "version": "native-v0.0.1",
+  "version": "native-v1.0.0",
   "description": "Minecraft server management desktop app",
   "homepage": "https://github.com/tukuyomil032/MC-Vector",
   "license": "Proprietary",
-  "url": "https://github.com/tukuyomil032/MC-Vector/releases/download/vnative-v0.0.1/MC-Vector_native-v0.0.1_windows-x86_64-setup.exe",
+  "url": "https://github.com/tukuyomil032/MC-Vector/releases/download/vnative-v1.0.0/MC-Vector_native-v1.0.0_windows-x86_64-setup.exe",
   "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
   "installer": {
     "script": [
